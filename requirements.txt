@@ -1,4 +1,5 @@
 
 streamlit
-google-genei
+google-genai
+
 
